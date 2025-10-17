@@ -1,0 +1,5 @@
+import{t as r,i as c}from"./introduction-Bqop9Vil.js";import{g as p}from"./content-BiMZJ2tf.js";import{d as i,h as d,c as e,b as s,u as a,o as n}from"./index-D-AOcr-n.js";import{_ as l}from"./_plugin-vue_export-helper-DlAUqK2U.js";import"./request-71bKF2pt.js";const _=["innerHTML"],m={key:1},f=`<h1>橙果工作室</h1>
+                <h1>外宣部</h1>`,u=`
+<p>外宣部是橙果学生组织中负责外部宣传和沟通的重要部门。分为外联和宣传两个板块，宣传方向主要职责包括宣传策划、媒体传播、社交媒体管理、宣传物料制作、摄影摄像；外联方向是主要致力于与校外企业和公司建立合作关系，争取赞助支持，同时加强与其他学校的合作与联络。</p>
+<p>加入外宣部将为您提供丰富多样的学习和锻炼机会，包括参与宣传活动的策划和执行、学习宣传策略和技巧、积累宝贵的宣传和传媒经验。无论您对宣传、设计、摄影、媒体传播还是社交媒体运营以及与相关团体灵活沟通感兴趣，我们都欢迎您的加入，共同为橙果的发展做出贡献。</p>
+`,g=i({__name:"index",setup(h){let t=d();return(async()=>{const o=(await p(4)).data;t.value=o})(),(o,v)=>(n(),e("div",null,[s(r,{slogan:f}),a(t)&&a(t).content?(n(),e("div",{key:0,innerHTML:a(t).content,class:"content"},null,8,_)):(n(),e("div",m,[s(c,{title:"外宣部简介",paragraph:u,"img-src":"/department/externalPropagandaDepartment.jpg"})]))]))}}),B=l(g,[["__scopeId","data-v-55e360a9"]]);export{B as default};
